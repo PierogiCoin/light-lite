@@ -1,0 +1,19 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #101010; color: #f4f2ed; font: 16px/1.5 Arial,sans-serif; --pad: clamp(20px,5vw,100px) }
+a { color: inherit; text-underline-offset: .32em }
+a:hover, small { color: #ff6258 }
+a:focus-visible { outline: 3px solid #ff6258; outline-offset: 5px }
+header, p, .hero a { font: 12px/1.6 monospace; text-transform: uppercase; letter-spacing: .09em }
+header { display: flex; justify-content: space-between; position: absolute; width: 100%; padding: 24px var(--pad) }
+header a { text-decoration: none; padding-block: 10px }
+header a:first-child { font: bold 18px Arial }
+.hero { min-height: max(460px,92svh); padding: 110px var(--pad) 8vh; display: flex; flex-direction: column; justify-content: end; align-items: start; background: linear-gradient(#0009, transparent 35%,#000b),url(photos/hero.jpg) center/cover }
+h1,h2 { margin: 0; font-weight: 500; line-height: 1; letter-spacing: -.07em }
+h1 { font-size: min(21vw,340px); margin: 0 0 .2em -.05em }
+h2, footer a { font-size: clamp(36px,6vw,110px) }
+#work,footer { padding: 8vw var(--pad) }
+#work p { color: #ccc; max-width: 55ch; margin: 24px 0 5vw }
+.grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 2vw }
+img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block }
+footer { border-top: 1px solid #444 }
+@media(max-width:640px) { .grid { grid-template-columns: 1fr; gap: 16px } }
